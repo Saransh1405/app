@@ -2,7 +2,7 @@
   "expo": {
     "name": "Nivas",
     "slug": "nivas",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -28,6 +28,7 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "package": "com.nivas.app",
+      "versionCode": 2,
       "predictiveBackGestureEnabled": false,
       "usesCleartextTraffic": true
     },
@@ -38,6 +39,11 @@
       "expo-font",
       "@react-native-community/datetimepicker",
       "expo-secure-store"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "1caf3326-7f1c-49b5-8045-1777021c8c82"
+      }
+    }
   }
 }

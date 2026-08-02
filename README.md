@@ -52,6 +52,29 @@ Scan the QR code with Expo Go, then sign in with your staff credentials.
 
 **Sign out:** long-press the avatar button on the Home screen.
 
+## Build a free Android APK (EAS)
+
+Shareable install file without Play Store. Requires a free [Expo](https://expo.dev) account.
+
+```bash
+cd app
+npm install -g eas-cli   # once
+eas login                # browser / email login
+eas build:configure      # links project; fills app.json projectId
+npm run build:android:apk
+```
+
+When the cloud build finishes, open the Expo build URL, download the `.apk`, and install on Android (allow unknown sources).
+
+**API URL:** `EXPO_PUBLIC_API_URL` from `.env` is baked into the APK at build time. For phones on your Wi‑Fi, use your LAN IP. For users off your network, point it at a publicly reachable backend first.
+
+Profiles in `eas.json`:
+
+| Profile | Output | Command |
+|---------|--------|---------|
+| `preview` | APK (sideload) | `npm run build:android:apk` |
+| `production` | AAB (Play Store later) | `npm run build:android:aab` |
+
 ## Project structure
 
 ```
